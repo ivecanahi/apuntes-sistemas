@@ -10,3 +10,4 @@ Apuntes de la Unidad 2 de **Sistemas Digitales**, ordenados por fecha.
 | 1 | — | 7 | Fundamentos de comunicación serial y UART | [Parte 1](Semana7_Parte1.md) |
 | 2 | — | 7 | I2C: un bus para varios dispositivos | [Parte 2](Semana7_Parte2.md) |
 | 3 | — | 7 | SPI y elección de la interfaz | [Parte 3](Semana7_Parte3.md) |
+| 4 | — | 7 | FreeRTOS en el ESP32: tareas, colas y mutex | [Parte 4](Semana7_Parte4.md) |
