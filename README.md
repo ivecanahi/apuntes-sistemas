@@ -29,6 +29,9 @@ Cada semana tiene su propio color: rosa (1), café (2), lila (3) y menta (4).
 | 24/11/2026 | 5 | Procesamiento digital de señales y pantallas LCD en ESP32 | [Parte 1](unidad-2/Semana5_Parte1.md) |
 | 25/11/2026 | 5 | Decibelios, sensor LM35 y pantallas LCD | [Parte 2](unidad-2/Semana5_Parte2.md) |
 | Complemento | 5 | Programar la LCD por I2C y procesar la temperatura | [Parte 3](unidad-2/Semana5_Parte3.md) |
+| — | 7 | Fundamentos de comunicación serial y UART | [Parte 1](unidad-2/Semana7_Parte1.md) |
+| — | 7 | I2C: un bus para varios dispositivos | [Parte 2](unidad-2/Semana7_Parte2.md) |
+| — | 7 | SPI y elección de la interfaz | [Parte 3](unidad-2/Semana7_Parte3.md) |
 
 ## Unidad 3
 
